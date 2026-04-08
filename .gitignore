@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+node_modules/
+npm-debug.log*
+yarn-error.log
+
+*.zip
+*.crx
+*.pem
+dist/
+build/
